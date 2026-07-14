@@ -1,0 +1,88 @@
+import type { Skill } from "@/types/skill";
+
+export const skills: Skill[] = [
+  {
+    name: "Python",
+    category: "language",
+    level: 95,
+    description: "Primary language for backend systems, automation, and AI",
+    slot: "primary",
+  },
+  {
+    name: "Go",
+    category: "language",
+    level: 85,
+    description: "High-performance concurrent systems and microservices",
+    slot: "secondary",
+  },
+  {
+    name: "Docker",
+    category: "tool",
+    level: 90,
+    description: "Container orchestration and deployment",
+    slot: "equipment",
+  },
+  {
+    name: "Redis",
+    category: "database",
+    level: 85,
+    description: "In-memory caching and message brokering",
+    slot: "equipment",
+  },
+  {
+    name: "PostgreSQL",
+    category: "database",
+    level: 88,
+    description: "Relational database management systems",
+    slot: "equipment",
+  },
+  {
+    name: "MongoDB",
+    category: "database",
+    level: 80,
+    description: "NoSQL document databases",
+    slot: "equipment",
+  },
+  {
+    name: "Linux",
+    category: "platform",
+    level: 92,
+    description: "Systems administration and server management",
+    slot: "tool",
+  },
+  {
+    name: "NGINX",
+    category: "tool",
+    level: 82,
+    description: "Reverse proxy and load balancing",
+    slot: "tool",
+  },
+  {
+    name: "Cloudflare",
+    category: "platform",
+    level: 78,
+    description: "CDN, DNS, and edge computing",
+    slot: "tool",
+  },
+  {
+    name: "AWS",
+    category: "cloud",
+    level: 85,
+    description: "Cloud infrastructure and services",
+    slot: "equipment",
+  },
+  {
+    name: "FastAPI",
+    category: "framework",
+    level: 90,
+    description: "High-performance Python API framework",
+    slot: "equipment",
+  },
+  {
+    name: "NodeJS",
+    category: "framework",
+    level: 80,
+    description: "JavaScript runtime for backend services",
+    slot: "equipment",
+  },
+];
